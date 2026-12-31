@@ -4,6 +4,12 @@ StageBound replays security update schedules for fixed cloud images. A request a
 
 The experiments compare schedules with identical input histories, verify the results against offline solvers and enumerate short histories. All primary observations, installed inventories, package-manager selections and security-notice links are in `data/`.
 
+## Citation
+
+Yavas, C. E., Mead, N. R., Chen, L., & Shan, L. (2026). *StageBound experiments for security update validation* ([v1.2.0](https://github.com/cemildocuments/stagebound/releases/tag/v1.2.0)) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25846511](https://doi.org/10.5281/zenodo.25846511)
+
+See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
+
 ## Reproduce the results
 
 Use Python 3.12 in the repository root. The only required Python package is the pinned Debian version comparator. The main experiment and the regression tests run offline after installation.
@@ -118,4 +124,4 @@ The tool verifies the status file, compressed and uncompressed index digests, AP
 
 The measured events are changes in simulated upgrade plans for reproducible template rebuilds. A promotion means the tested cut was released under the specified policy. Test outcomes, emergency revocations, installation success, exposure on running systems and security impact require separate evidence.
 
-Use [CITATION.cff](CITATION.cff) for software citation. The experiment code is under the [MIT license](LICENSE). The [source notes](data/SOURCES.md) credit Canonical, the Ubuntu and Debian communities and CISA, and specify the applicable upstream terms.
+The experiment code is under the [MIT license](LICENSE). The [source notes](data/SOURCES.md) credit Canonical, the Ubuntu and Debian communities and CISA, and specify the applicable upstream terms.

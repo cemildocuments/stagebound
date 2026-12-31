@@ -2,7 +2,12 @@ cff-version: 1.2.0
 type: software
 message: "Please cite this version of the StageBound experiments."
 title: "StageBound experiments for security update validation"
-version: "1.0.0"
+version: "v1.2.0"
+date-released: 2026-12-31
+doi: "10.5281/zenodo.25846511"
+repository-code: "https://github.com/cemildocuments/stagebound"
+url: "https://github.com/cemildocuments/stagebound/releases/tag/v1.2.0"
+commit: "2ca20f7e3e0da0ded6ad022cc2bbaef53474d609"
 license: MIT
 authors:
   - family-names: Yavas
